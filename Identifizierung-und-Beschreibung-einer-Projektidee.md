@@ -3,7 +3,7 @@ Man möchte gerne zu einem bestimmten Ort oder hat einen wichtigen Termin, jedoc
 Man könnte mit einem Fahrrad fahren, doch dies ist nicht möglich, wenn man zum Beispiel zu einem Vorstellungsgespräch muss und dort in schicken Sachen vorstellig werden sollte.
 
 ## Research
-Es gibt bereits verschiedene Services, die in diesem Szenario versuchen hilfreich zu sein. 
+Es gibt bereits verschiedene Services, die in diesem Szenario schon versuchen hilfreich zu sein. Da wäre zum einen 
 
 ## Unsere Idee einer Umsetzung 
 bla
