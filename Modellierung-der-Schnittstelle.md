@@ -1,3 +1,5 @@
+![](https://cdn.discordapp.com/attachments/772737194845667342/785585588132249681/Restbook.png)
+
 Definition der verschiedenen Ressourcen und Parameter
 
 Die Ressource in unserem Szenario hat die URI "https://wir-suchen-dein-fahrer.com/". Diese ist über eine SSL/TLS verschlüsselte HTTP-Verbindung erreichbar.  Zur besseren Verwendung (sowohl von Entwicklern, als auch von Privatanwendern) haben wir uns entschieden die Repräsentation dieser URI wahlweise in JSON, PDF oder XML ... anzubieten (Ergänzungen folgen).
