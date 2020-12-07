@@ -1,1 +1,1 @@
-![erstmals finales Domänenmodell](https://drive.google.com/file/d/1PI69Dp2we7fEvVpbl_WKuR5iah5gRVRY/view)modell
+![erstmals finales Domänenmodell](https://media.discordapp.net/attachments/772737194845667342/785521469912121354/Untitled_Diagram.png?width=1033&height=677)modell
