@@ -1,1 +1,1 @@
-logisch, nääää
+![](https://cdn.discordapp.com/attachments/772737194845667342/785213069902086194/20201206_193541.jpg)
