@@ -1,1 +1,4 @@
 ![](https://cdn.discordapp.com/attachments/772737194845667342/785213069902086194/20201206_193541.jpg)
+
+Der User Fragt mittels einer App, oder dem Browser über das Internet/Intranet, den Web Server an. Der Webserver greift über 
+die CF-Seite, oder dem Appservice, auf den Cold Fusion Application Server zu. Dieser Server verwaltet die Verschiedenen Funktionen der Internetseite und der App. Hierzu zählen zum Beispiel die Benachrichtigungen, Nachrichten, User Informationen und Fahrplaninformationen. Diese Funktionen werden dann mittels einer Webseite, oder dem App Browser, an den Web Server übermittelt und dem User mittels dem Internet/Intranet ausgegeben.
