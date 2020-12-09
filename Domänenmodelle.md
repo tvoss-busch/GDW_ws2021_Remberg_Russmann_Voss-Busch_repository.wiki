@@ -1,4 +1,4 @@
-(1)![erstmals finales Domänenmodell](https://cdn.discordapp.com/attachments/772737194845667342/785521469912121354/Untitled_Diagram.png)
+(1)![](https://app.diagrams.net/#G1PI69Dp2we7fEvVpbl_WKuR5iah5gRVRY)
 
 
 
