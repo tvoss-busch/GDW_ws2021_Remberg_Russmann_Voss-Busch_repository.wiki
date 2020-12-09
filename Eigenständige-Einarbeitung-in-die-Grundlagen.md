@@ -3,7 +3,7 @@
 ## Oliver Russmann
 
 ## Thyron Voß-Busch
--Youtube Tutorials zu Rest angeschaut und Wichtige Verständnis Informationen Raus geschrieben 
+-Youtube Tutorials zu REST angeschaut und Wichtige Verständnis Informationen Raus geschrieben 
 
 -JavaScript Tutorial angeschaut, aber noch nicht wirklich eingearbeitet, da Implementierung nächstes Jahr gemacht wird 
 
