@@ -1,7 +1,7 @@
 (1)![](https://media.discordapp.net/attachments/772737194845667342/786355359618170880/DBMS-ER-Diagramm_UML-Notation.png?width=1397&height=676)
 (Link: https://media.discordapp.net/attachments/772737194845667342/786355359618170880/DBMS-ER-Diagramm_UML-Notation.png?width=1397&height=676)
 
-(2) Das obere Domänenmodell behandelt die Domäne der Online Mitfahrdienste. Um die Beziehungen der einzelnen Entitäten klarer zu verdeutlichen, wird hier die aus der ERM-Modellierung bekannte Krähenfuß-Notation benutzt. Zudem sind die Beziehungen durch jeweils ein Attribut bezeichnet. 
+(1) Das obere Domänenmodell behandelt die Domäne der Online Mitfahrdienste. Um die Beziehungen der einzelnen Entitäten klarer zu verdeutlichen, wird hier die aus der ERM-Modellierung bekannte Krähenfuß-Notation benutzt. Zudem sind die Beziehungen durch jeweils ein Attribut bezeichnet. 
 
 
 
