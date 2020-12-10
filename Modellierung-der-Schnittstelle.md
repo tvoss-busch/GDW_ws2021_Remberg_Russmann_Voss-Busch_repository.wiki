@@ -38,4 +38,10 @@ en sich im Bezeichner der URI charakteristisch nach einem Fragezeichen "?", das 
 |/drivers/offers/destinations        |  Zeigt eine Liste mit beliebten Reisezielen an (Code 200) | Methode nicht erlaubt (Code 405)  | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)| 
 |/drivers/offers/destinations/{id}        | Zeigt eine Liste mit Mitfahr-/ Reiseangeboten an (Code 200)  | Neue Route wird ausgewählt (Code 200)  |Aktuelle Route wird geupdated (Code 200) | Löscht aktuelle Suche (Code 204 bzw. 200)| 
 |/maps       |  Zeigt die Map an (Code 200) |  Methode nicht erlaubt (Code 405) | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)|
-|/maps/{user-id}/tracking        | Zeigt die Route/ aktuelle Position des Nutzers an (Code 200)  |  Methode nicht erlaubt (Code 405) | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)| 
+|/maps/{user-id}/tracking        | Zeigt die Route/ aktuelle Position des Nutzers an (Code 200)  |  Methode nicht erlaubt (Code 405) | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)|
+
+***
+
+**TODO**
+
+Die essentiellen Ressourcen und Methoden/ Verben sind definiert worden. Im weiteren Vorgehen kann man darüber diskutieren ob im Rahmen unseres Projektes auch 
