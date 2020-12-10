@@ -8,10 +8,9 @@ Die Ressource in unserem Szenario hat die URI "https://wir-suchen-dein-fahrer.co
 
 **Primärressourcen**
 
-Zu den Primärressourcen zählen bei uns die Ressourcen "Users", "Drivers", "Maps", "Offers", "Bookings", "Tracking".
+Zu den Primärressourcen zählen bei uns die Ressourcen "Users", "Drivers", "Maps", "Offers", "Bookings".
 Unter Listenressourcen fallen in unserem Szenario etwa "User mit ÖPNV-Ticket".
-Alle Path-Parameter befinden sich im URI-Bezeichner nach ".com" und sind durch einen Querstrich "/" von einander getrennt. Sie dienen dazu die Ressource vollständig zu identifizieren. Es handelt sich dabei um die folgenden Path-Parameter: "/users", "/users/id", "users/bookings", "/drivers", "drivers/id", "/drivers/offer", "/maps" "/maps/position", "/maps/tracking".
-
+Alle Path-Parameter befinden sich im URI-Bezeichner nach ".com" und sind durch einen Querstrich "/" von einander getrennt. Sie dienen dazu die Ressource vollständig zu identifizieren. Es handelt sich dabei um die folgenden Path-Parameter, die weiter unten in der Tabelle zu "Semantik der Verben" aufgelistet sind.
 ***
 
 **Query-Parameter**
@@ -23,17 +22,21 @@ en sich im Bezeichner der URI charakteristisch nach einem Fragezeichen "?", das 
 
 **Semantik der Verben**
 
-| Ressource        | GET          | PUT        | POST        | DELETE |
+| Ressource        | GET          | POST        | PUT        | DELETE |
 | -------------       |:-------------:|:-------------:|:-------------:|:-------------:|
-|/users      |  Zeigt die Liste aller User |   | ||
-|/users/id    | Zeigt die ID eines Users an  |   | || 
-|/users/bookings      |   |   | || 
+|/users      |  Zeigt die Liste aller User |    | ||
+|/users/{id}    | Zeigt die ID eines Users an  | Legt einen neuen User an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code ).  | Legt einen neuen User an, falls ID nicht vorhanden (Code 201). | Löscht User (Code 200).|
+|/users/{id}/bookings      |   |   | ||
+|/users/{id}/bookings/{id}      |   |   | ||
+|/users/id/account-information     |   |   | ||  
 |/drivers       |   |   | || 
-|/drivers/id |   |   | ||
-|/drivers/offer   |   |   | ||  
+|/drivers/{id} |   |   | ||
+|/drivers/{id}/offers   |   |   | ||
+|/drivers/{id}/offers/{id}   |   |   | ||
+|/drivers/{id}/account-information   |   |   | || 
+|/drivers/offers   |   |   | ||
 |/maps       |   |   | ||
-|/maps/position        |   |   | || 
-|/maps/tracking        |   |   | || 
+|/maps/{user-id}/tracking        |   |   | || 
 |        |   |   | || 
 |        |   |   | || 
 
