@@ -24,7 +24,7 @@ en sich im Bezeichner der URI charakteristisch nach einem Fragezeichen "?", das 
 
 | Ressource        | GET          | POST        | PUT        | DELETE |
 | -------------       |:-------------:|:-------------:|:-------------:|:-------------:|
-|/users      |  Zeigt die Liste aller Nutzer |  Methode nicht erlaubt (Code 405)  |Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405)|
+|/users      |  Zeigt die Liste aller Nutzer an (Code 200) |  Methode nicht erlaubt (Code 405)  |Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405)|
 |/users/{id}    | Zeigt die ID eines Nutzer an (Code 200)  | Legt einen neuen Nutzer an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).  | Legt einen neuen Nutzer an, falls ID nicht vorhanden (Code 201). | Löscht Nutzer (Code 204 bzw. 200).|
 |/users/{id}/bookings      | Zeigt die Liste aller gebuchten Mitfahrangebote an (Code 200)  |  Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405)|
 |/users/{id}/bookings/{id}      |   Zeigt eine spezifisches Buchung eines spezifischen Nutzers an (Code 200)  |Legt eine neue Buchung an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).   |Legt eine neue Buchung an, falls ID nicht vorhanden (Code 201). Ansonsten wird Buchung geupdated (Code 200) | Buchung aus Liste löschen (Code 204 bzw. 200)|
