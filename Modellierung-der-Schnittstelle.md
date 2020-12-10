@@ -28,7 +28,7 @@ en sich im Bezeichner der URI charakteristisch nach einem Fragezeichen "?", das 
 |/users/{id}    | Zeigt die ID eines Users an  | Legt einen neuen User an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code ).  | Legt einen neuen User an, falls ID nicht vorhanden (Code 201). | Löscht User (Code 200).|
 |/users/{id}/bookings      |   |   | ||
 |/users/{id}/bookings/{id}      |   |   | ||
-|/users/id/account-information     |   |   | ||  
+|/users/{id}/account-information     |   |   | ||  
 |/drivers       |   |   | || 
 |/drivers/{id} |   |   | ||
 |/drivers/{id}/offers   |   |   | ||
