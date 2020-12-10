@@ -43,7 +43,7 @@ en sich im Bezeichner der URI charakteristisch nach einem Fragezeichen "?", das 
 |/maps       |  Zeigt die Map an (Code 200) |  Methode nicht erlaubt (Code 405) | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)|
 |/maps/{user-id}/tracking        | Zeigt die Route/ aktuelle Position des Nutzers an (Code 200)  |  Methode nicht erlaubt (Code 405) | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)|
 
-Im Falle von GET anfragen zu nicht existierenden Ressourcen sollte generell mit Code 404 reagiert werden.
+Im Falle von GET-Requests zu nicht existierenden Ressourcen sollte generell mit Code 404 reagiert werden.
 ***
 
 **TODO**
