@@ -5,6 +5,12 @@ Zu Github habe ich mich durch Grundlagen der Webapplikation https://learngitbran
 
 ## Oliver Russmann
 
+- Bearbeitung des 1. Aufgabenblatts
+- Durcharbeiten des Basic-Javascript Tutorials (ganz) und ES6 zur Hälfte.
+- eigenständige Recherche zu den Themen HTML und REST
+- Github-Basics durch eigenständige Recherche
+- JNode-Basics durch eigenständige Recherche
+
 ## Thyron Voß-Busch
 -Youtube Tutorials zu REST angeschaut und Wichtige Verständnis Informationen Raus geschrieben 
 
