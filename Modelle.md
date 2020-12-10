@@ -20,3 +20,7 @@ In diesem Modell sind die einzelnen Service Provider noch nicht spezifiziert, so
 (Link: https://cdn.discordapp.com/attachments/772737194845667342/783368741420793916/Domanenmodell_Bus.png)
 
 (3) In diesem Modell haben wir uns kurz darum Gedanken gemacht, wie eigentlich das Fahren mit dem öffentlichen Personalnahverkehr, sprich Bus und Bahn abläuft. Der wichtigste Teil für uns ist hier farbig markiert. Wir wollen mit unserem System dem Benutzer mit Hilfe von gut geordneten und übersichtlichen Informationen dazu bringen das "Event", also die Benutzung eines Objekts des öffentlichen Personalnahverkehrs, zu starten. Es soll für den Benutzer möglichst einfach werden und eine Zeitersparnis bieten, damit dieser von der herkömmlichen Methode (auf teils unübersichtlichen Fahrplänen nachgucken und seine komplette Reise planen) absieht.
+
+
+(3)![](https://media.discordapp.net/attachments/772737194845667342/786574913775468554/Modell_v1.png?width=1048&height=676)
+(Link: https://media.discordapp.net/attachments/772737194845667342/786574913775468554/Modell_v1.png?width=1048&height=676)
