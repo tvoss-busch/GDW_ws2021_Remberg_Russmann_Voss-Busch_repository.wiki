@@ -12,3 +12,9 @@
 Als weiteren Grund, nicht die API von BlaBlaCar zu verwenden, ist die undurchsichtige Verwaltung der User Accounts. Ein User müsste demnach, so die Hypothese, einen Account mit BlaBlaCar und mit unserem Service verknüpfen. Dies würde zu einer Redundanz der Daten führen.
 
 In diesem Modell sind die einzelnen Service Provider noch nicht spezifiziert, sondern besitzen nur einen allgemeinen Bezeichner, der die Domäne benennt. 
+
+
+
+
+(3)![](https://cdn.discordapp.com/attachments/772737194845667342/783368741420793916/Domanenmodell_Bus.png)
+(Link:https://cdn.discordapp.com/attachments/772737194845667342/783368741420793916/Domanenmodell_Bus.png)
