@@ -26,3 +26,4 @@ In diesem Modell sind die einzelnen Service Provider noch nicht spezifiziert, so
 (Link: https://media.discordapp.net/attachments/772737194845667342/786580836597628978/Modell_v1_1.png?width=1048&height=676)
 
 (4) Dieses Modell zeigt wo unser Web Service verortet ist, welcheanderen Web Services eingebunden sind und welche Schnittstellen genutzt werden.
+Dieses Modell verdeutlicht vorallem das Zusammenspiel einzelner Domänen, ohne explizit auf eine spätere Implementierung einzelner Komponenten oder Klassen einzuegehen: Einzelne hier gezeigt Aspekte können später nicht berücksichtigt werden (z.B. das "Co-Leasing").
