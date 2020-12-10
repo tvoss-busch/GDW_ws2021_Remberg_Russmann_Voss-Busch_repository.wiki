@@ -24,23 +24,18 @@ en sich im Bezeichner der URI charakteristisch nach einem Fragezeichen "?", das 
 
 | Ressource        | GET          | POST        | PUT        | DELETE |
 | -------------       |:-------------:|:-------------:|:-------------:|:-------------:|
-|/users      |  Zeigt die Liste aller User |  Methode nicht erlaubt (Code 405)  |Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405)|
-|/users/{id}    | Zeigt die ID eines Users an  | Legt einen neuen User an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).  | Legt einen neuen User an, falls ID nicht vorhanden (Code 201). | Löscht User (Code 204 bzw. 200).|
-|/users/{id}/bookings      |   |   | ||
-|/users/{id}/bookings/{id}      |   |   | ||
-|/users/{id}/account-information     |   |   | ||  
-|/drivers       |   |   | || 
-|/drivers/{id} |   |   | ||
-|/drivers/{id}/offers   |  Zeigt eine Liste mit Mitfahrangeboten eines spezifischen Fahrers an (Code 200) |   | ||
+|/users      |  Zeigt die Liste aller Nutzer |  Methode nicht erlaubt (Code 405)  |Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405)|
+|/users/{id}    | Zeigt die ID eines Nutzer an (Code 200)  | Legt einen neuen Nutzer an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).  | Legt einen neuen Nutzer an, falls ID nicht vorhanden (Code 201). | Löscht Nutzer (Code 204 bzw. 200).|
+|/users/{id}/bookings      | Zeigt die Liste aller gebuchten Mitfahrangebote an (Code 200)  |  Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405)|
+|/users/{id}/bookings/{id}      |   Zeigt eine spezifisches Buchung eines spezifischen Nutzers an (Code 200)  |Legt eine neue Buchung an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).   |Legt eine neue Buchung an, falls ID nicht vorhanden (Code 201). Ansonsten wird Buchung geupdated (Code 200) | Buchung aus Liste löschen (Code 204)|
+|/users/{id}/account-information     |  Zeigt die Nutzer-Informationen eines spezifischen Nutzers an (Code 200)  |   Legt neue Nutzer-Informationen an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).  |Legt einen neue Nutzer-Informationen an, falls ID nicht vorhanden (Code 201). Ansonsten werden Nutzer-Informationen geupdated (Code 200) |Nutzer-Informationen werden gelöscht (Code 204)|   
+|/drivers       | Zeigt eine nach Bewertungen sortierte Liste mit Fahrern an (Code 200)  | Methode nicht erlaubt (Code 405)  | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)| 
+|/drivers/{id} | Zeigt die ID eines Fahrers an (Code 200) | Legt einen neuen Fahrer an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).  | Legt einen neuen Fahrer an, falls ID nicht vorhanden (Code 201). Ansonsten werden Fahrer-Informationen geupdated (Code 200) | Löscht Fahrer (Code 204 bzw. 200).|
+|/drivers/{id}/offers   |  Zeigt eine Liste mit Mitfahrangeboten eines spezifischen Fahrers an (Code 200) | Methode nicht erlaubt (Code 405)  |Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405)|
 |/drivers/{id}/offers/{id}   | Zeigt ein spezifisches Mitfahrangebot eines spezifischen Fahrers an (Code 200)  |Legt ein neues Mitfahrangebot an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).   |Legt ein neues Mitfahrangebot an, falls ID nicht vorhanden (Code 201). Ansonsten wird Mitfahrangebot geupdated (Code 200) | Mitfahrangebot aus Liste löschen (Code 204)|
-|/drivers/{id}/account-information   | Zeigt User-Informationen an (Code 200)  | Legt neue User-Informationen an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).  |Legt einen neue User-Informationen an, falls ID nicht vorhanden (Code 201). Ansonsten werden User-Informationen geupdated (Code 200) |User-Informationen gelöscht (Code 204)| 
+|/drivers/{id}/account-information   | Zeigt Account-Informationen eines spezifischen Fahrers an (Code 200)  | Legt neue Fahrer-Informationen an, falls ID nicht vorhanden (Code 201). Ansonsten keine Änderung (Code 405).  |Legt einen neue Fahrer-Informationen an, falls ID nicht vorhanden (Code 201). Ansonsten werden Fahrer-Informationen geupdated (Code 200) |Fahrer-Informationen gelöscht (Code 204)| 
 |/drivers/offers   | Zeigt eine Liste mit aktuellen Mitfahrangeboten an (Code 200)  | Methode nicht erlaubt (Code 405)  |Methode nicht erlaubt (Code 405) |Methode nicht erlaubt (Code 405)|
 |/drivers/offers/destinations        |  Zeigt eine Liste mit beliebten Reisezielen an (Code 200) | Methode nicht erlaubt (Code 405)  | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)| 
 |/drivers/offers/destinations/{id}        | Zeigt eine Liste mit Mitfahr-/ Reiseangeboten an (Code 200)  | Neue Route wird ausgewählt (Code 200)  |Aktuelle Route wird geupdated (Code 200) | Löscht aktuelle Suche (Code 204 bzw. 200)| 
 |/maps       |  Zeigt die Map an (Code 200) |  Methode nicht erlaubt (Code 405) | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)|
-|/maps/{user-id}/tracking        | Zeigt die Route/ aktuelle Position des Users an (Code 200)  |  Methode nicht erlaubt (Code 405) | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)| 
-|        |   |   | || 
-|        |   |   | || 
-
-
-***
+|/maps/{user-id}/tracking        | Zeigt die Route/ aktuelle Position des Nutzers an (Code 200)  |  Methode nicht erlaubt (Code 405) | Methode nicht erlaubt (Code 405)|Methode nicht erlaubt (Code 405)| 
