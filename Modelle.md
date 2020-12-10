@@ -24,3 +24,5 @@ In diesem Modell sind die einzelnen Service Provider noch nicht spezifiziert, so
 
 (4)![Modell_2](https://media.discordapp.net/attachments/772737194845667342/786580836597628978/Modell_v1_1.png?width=1048&height=676)
 (Link: https://media.discordapp.net/attachments/772737194845667342/786580836597628978/Modell_v1_1.png?width=1048&height=676)
+
+(4) Dieses Modell zeigt wo unser Web Service verortet ist, welcheanderen Web Services eingebunden sind und welche Schnittstellen genutzt werden.
