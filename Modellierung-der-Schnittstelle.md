@@ -8,7 +8,7 @@ Die Ressource in unserem Szenario hat die URI "https://wir-suchen-dein-fahrer.co
 
 **Primärressourcen**
 
-Zu den Primärressourcen zählen bei uns die Ressourcen "Users", "Drivers", "Maps", "Offers", "Bookings".
+Zu den Primärressourcen zählen bei uns die Ressourcen "Users", "Drivers", "Maps", "Offers", "Bookings" und "Maps".
 Unter Listenressourcen fallen in unserem Szenario etwa "User mit ÖPNV-Ticket".
 Alle Path-Parameter befinden sich im URI-Bezeichner nach ".com" und sind durch einen Querstrich "/" von einander getrennt. Sie dienen dazu die Ressource vollständig zu identifizieren. Es handelt sich dabei um die folgenden Path-Parameter, die weiter unten in der Tabelle zu "Semantik der Verben" aufgelistet sind.
 ***
