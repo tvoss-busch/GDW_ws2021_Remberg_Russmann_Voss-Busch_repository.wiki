@@ -10,7 +10,7 @@ Die Ressource in unserem Szenario hat die URI "https://wir-suchen-dein-fahrer.co
 
 Zu den Primärressourcen zählen bei uns die Ressourcen "Users", "Drivers", "Maps", "Offers", "Bookings", "Tracking".
 Unter Listenressourcen fallen in unserem Szenario etwa "User mit ÖPNV-Ticket".
-Alle Path-Parameter befinden sich im URI-Bezeichner nach ".com" und sind durch einen Querstrich "/" von einander getrennt. Sie dienen dazu die Ressource vollständig zu identifizieren. Es handelt sich dabei um die folgenden Path-Parameter: "/users/userdetails", "/drivers/offer", "/maps/position", "/offers", "/bookings", "/tracking".
+Alle Path-Parameter befinden sich im URI-Bezeichner nach ".com" und sind durch einen Querstrich "/" von einander getrennt. Sie dienen dazu die Ressource vollständig zu identifizieren. Es handelt sich dabei um die folgenden Path-Parameter: "/users", "/users/id", "users/bookings", "/drivers", "drivers/id", "/drivers/offer", "/maps" "/maps/position", "/maps/tracking".
 
 ***
 
@@ -23,6 +23,19 @@ en sich im Bezeichner der URI charakteristisch nach einem Fragezeichen "?", das 
 
 **Semantik der Verben**
 
+| Ressource        | GET          | PUT        | POST        | DELETE |
+| -------------       |:-------------:|:-------------:|:-------------:|:-------------:|
+|/users      |  Zeigt die Liste aller User |   | ||
+|/users/id    | Zeigt die ID eines Users an  |   | || 
+|/users/bookings      |   |   | || 
+|/drivers       |   |   | || 
+|/drivers/id |   |   | ||
+|/drivers/offer   |   |   | ||  
+|/maps       |   |   | ||
+|/maps/position        |   |   | || 
+|/maps/tracking        |   |   | || 
+|        |   |   | || 
+|        |   |   | || 
 
 
 ***
